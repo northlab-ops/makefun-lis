@@ -1,7 +1,3 @@
-def lis(a):
-  d=[]
-  for x in a:
-    i=sum(y<x for y in d)
-    d[i:i+1]=[x]
-
-  return len(d)
+t=[]
+for x in map(int,open(0).read().split()):i=sum(y<x for y in t);t[i:i+1]=x,
+print(len(t))
